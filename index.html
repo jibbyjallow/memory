@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="menu">
+
+    <label for="nivells">Nivell de dificultat:</label>
+    <select id="nivells">
+      <option value="300">Fàcil (5 min)</option>
+      <option value="240">Mitjà (4 min)</option>
+      <option value="180">Difícil (3 min)</option>
+      <option value="120">Expert (2 min)</option>
+      <option value="40">Impossible (1 min)</option>
+    </select>
+
+    <button id="comencaboto">Inicia</button>
+    <div id="temps-restant"></div>
+  </div>
+
+  <section class="jocmemoria">
+
+  </section>
+
+  <script src="scripts.js"></script>
+  <div id="missatge-final" class="ocult"></div>
+</body>
+</html>
